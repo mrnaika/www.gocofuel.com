@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="generator" content=
+"HTML Tidy for Mac OS X (vers 31 October 2006 - Apple Inc. build 4474), see www.w3.org">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content=
+"width=device-width, initial-scale=1.0">
+<title>GOCO Fuel - Your Neighborhood Fuel &amp; Convenience
+Stop</title>
+
+<style type="text/css">
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg: #0F0F0F;
+            --section-bg: #1E1E1E;
+            --surface: #2A2A2A;
+            --surface-hover: #2F2F2F;
+
+            --text: #ffffff;
+            --text-strong: rgba(255, 255, 255, 0.9);
+            --text-muted: rgba(255, 255, 255, 0.7);
+            --text-muted-2: rgba(255, 255, 255, 0.6);
+
+            --accent: #00FF00;
+            --accent-contrast: #0F0F0F;
+            --accent-border: rgba(0, 255, 0, 0.2);
+            --accent-shadow: rgba(0, 255, 0, 0.4);
+
+            --nav-scrolled-bg: rgba(30, 30, 30, 0.95);
+
+            --hero-overlay-0: rgba(15, 15, 15, 0.25);
+            --hero-overlay-1: rgba(15, 15, 15, 0.4);
+            --hero-overlay-2: rgba(15, 15, 15, 0.7);
+            --hero-tint-0: rgba(0, 255, 0, 0.04);
+            --hero-tint-1: rgba(0, 255, 0, 0.03);
+            --hero-tint-spot: rgba(0, 255, 0, 0.03);
+
+            --hero-text: #ffffff;
+            --hero-text-muted: rgba(255, 255, 255, 0.7);
+        }
+
+        :root[data-theme="light"] {
+            --bg: #F6F7FB;
+            --section-bg: #FFFFFF;
+            --surface: #FFFFFF;
+            --surface-hover: #FFFFFF;
+
+            --text: #0F172A;
+            --text-strong: rgba(15, 23, 42, 0.9);
+            --text-muted: rgba(15, 23, 42, 0.72);
+            --text-muted-2: rgba(15, 23, 42, 0.62);
+
+            --accent: #00C853;
+            --accent-contrast: #06130B;
+            --accent-border: rgba(0, 200, 83, 0.25);
+            --accent-shadow: rgba(0, 200, 83, 0.25);
+
+            --nav-scrolled-bg: rgba(30, 30, 30, 0.95);
+
+            --hero-overlay-0: rgba(15, 15, 15, 0.28);
+            --hero-overlay-1: rgba(15, 15, 15, 0.45);
+            --hero-overlay-2: rgba(15, 15, 15, 0.75);
+            --hero-tint-0: rgba(0, 200, 83, 0.03);
+            --hero-tint-1: rgba(0, 200, 83, 0.02);
+            --hero-tint-spot: rgba(0, 200, 83, 0.02);
+
+            --hero-text: #ffffff;
+            --hero-text-muted: rgba(255, 255, 255, 0.75);
+        }
+
+        .skip-link {
+            position: absolute;
+            top: -100px;
+            left: 1rem;
+            background: var(--accent);
+            color: var(--accent-contrast);
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 700;
+            z-index: 10000;
+            transition: top 0.2s ease;
+        }
+
+        .skip-link:focus {
+            top: 1rem;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            overflow-x: hidden;
+            padding-top: 0;
+            transition: background-color 1s ease-in-out, color 1s ease-in-out;
+        }
+
+        /* Smooth theme transitions across all major sections/components */
+        .navbar,
+        .hero,
+        .services,
+        .fuel-types,
+        .rewards,
+        .locations,
+        .footer,
+        .section-title,
+        .section-subtitle,
+        .service-card,
+        .fuel-card,
+        .reward-item,
+        .rewards-main,
+        .map-placeholder,
+        .footer-link,
+        .cta-button,
+        .theme-toggle,
+        .nav-link {
+            transition:
+                background-color 0.7s ease,
+                color 0.7s ease,
+                border-color 0.7s ease,
+                box-shadow 0.7s ease,
+                text-shadow 0.7s ease,
+                opacity 0.7s ease;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .navbar,
+            .hero,
+            .services,
+            .fuel-types,
+            .rewards,
+            .locations,
+            .footer,
+            .section-title,
+            .section-subtitle,
+            .service-card,
+            .fuel-card,
+            .reward-item,
+            .rewards-main,
+            .map-placeholder,
+            .footer-link,
+            .cta-button,
+            .theme-toggle,
+            .nav-link {
+                transition: none;
+            }
+        }
+
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: transparent;
+            padding: 0.35rem 2rem;
+            z-index: 1000;
+            transition: all 0.5s ease;
+        }
+
+        .navbar.scrolled {
+            background: var(--nav-scrolled-bg);
+            backdrop-filter: blur(20px);
+            padding: 0.25rem 2rem;
+            box-shadow: 0 5px 30px rgba(0, 255, 0, 0.1);
+            border-bottom: 1px solid rgba(0, 255, 0, 0.2);
+        }
+
+        .navbar-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .navbar-links {
+            display: flex;
+            gap: 1.5rem;
+            align-items: center;
+        }
+
+        .navbar-logo {
+            display: inline-flex;
+            align-items: center;
+            margin-left: 0;
+            text-decoration: none;
+            line-height: 0;
+        }
+
+        .navbar-logo img {
+            height: 96px;
+            width: auto;
+            display: block;
+        }
+
+        [data-theme="light"] .navbar-logo__dark {
+            display: none;
+        }
+
+        html:not([data-theme="light"]) .navbar-logo__light {
+            display: none;
+        }
+
+        .nav-link {
+            color: #FFFFFF;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 650;
+            transition: all 0.3s ease;
+            position: relative;
+            padding: 0.35rem 0;
+            opacity: 0;
+            transform: translateY(-20px);
+            animation: fadeInDown 0.6s ease forwards;
+        }
+
+        .nav-link:nth-child(1) { animation-delay: 0.1s; }
+        .nav-link:nth-child(2) { animation-delay: 0.2s; }
+        .nav-link:nth-child(3) { animation-delay: 0.3s; }
+        .nav-link:nth-child(4) { animation-delay: 0.4s; }
+        .nav-link:nth-child(5) { animation-delay: 0.5s; }
+
+        @keyframes fadeInDown {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .nav-link::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+            box-shadow: 0 0 10px var(--accent);
+        }
+
+        .nav-link:hover {
+            color: var(--accent);
+        }
+
+        .nav-link:hover::before {
+            width: 100%;
+        }
+
+        .nav-cta {
+            background: var(--accent);
+            color: var(--accent-contrast);
+            padding: 0.5rem 1.25rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px var(--accent-shadow);
+            opacity: 0;
+            transform: translateY(-20px);
+            animation: fadeInDown 0.6s ease forwards;
+            animation-delay: 0.6s;
+        }
+
+        .nav-cta:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(0, 255, 0, 0.6);
+            filter: brightness(1.1);
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--accent);
+            font-size: 1.8rem;
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+
+        .theme-toggle {
+            background: transparent;
+            color: var(--text-strong);
+            border: 1px solid var(--accent-border);
+            padding: 0.45rem 0.9rem;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
+            opacity: 0;
+            transform: translateY(-20px);
+            animation: fadeInDown 0.6s ease forwards;
+            animation-delay: 0.7s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            white-space: nowrap;
+        }
+
+        .theme-toggle:hover {
+            transform: translateY(-3px);
+            border-color: var(--accent);
+            box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+        }
+
+        .theme-toggle__dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--accent);
+            box-shadow: 0 0 10px var(--accent);
+            flex: 0 0 auto;
+        }
+
+        .hero {
+            position: relative;
+            height: 100vh;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding-bottom: 5vh;
+            background: #0F0F0F url('Page_Title_Night.png') center center / cover no-repeat;
+            overflow: hidden;
+            transition: background 1.2s ease-in-out;
+        }
+
+        [data-theme="light"] .hero {
+            background: #F6F7FB url('Page_Title_Day.png') center center / cover no-repeat;
+        }
+
+        .hero .hero-bg-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(180deg, var(--hero-overlay-0) 0%, var(--hero-overlay-1) 45%, var(--hero-overlay-2) 100%),
+                        linear-gradient(135deg, var(--hero-tint-0) 0%, transparent 40%, var(--hero-tint-1) 100%);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .hero .hero-bg-overlay::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse 80% 60% at 50% 50%, var(--hero-tint-spot) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(0, 255, 0, 0.03) 1px, transparent 1px);
+            background-size: 50px 50px;
+            animation: moveGrid 20s linear infinite;
+        }
+
+        @keyframes moveGrid {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(50px, 50px); }
+        }
+        
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 50%, rgba(0, 255, 0, 0.06) 0%, transparent 50%),
+                        radial-gradient(circle at 70% 50%, rgba(0, 255, 0, 0.04) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            padding: 2rem;
+            max-width: 1200px;
+        }
+
+        .tagline {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: var(--hero-text);
+            font-weight: 600;
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 3rem;
+            color: var(--hero-text-muted);
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 1.3rem 3.5rem;
+            background: var(--accent);
+            color: var(--accent-contrast);
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.3rem;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 255, 0, 0.4);
+            margin: 0.5rem;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 255, 0, 0.6);
+            filter: brightness(1.1);
+        }
+
+        .cta-button.secondary {
+            background: transparent;
+            color: var(--accent);
+            border: 3px solid var(--accent);
+            box-shadow: 0 10px 30px rgba(0, 255, 0, 0.2);
+        }
+
+        .cta-button.secondary:hover {
+            background: rgba(0, 255, 0, 0.1);
+            box-shadow: 0 15px 40px rgba(0, 255, 0, 0.4);
+        }
+
+        .services {
+            padding: 5rem 2rem;
+            background: var(--section-bg);
+            position: relative;
+        }
+
+        #services .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        #services .section-subtitle {
+            font-size: 1.05rem;
+            margin-bottom: 3rem;
+            max-width: 620px;
+        }
+
+        .section-title {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: var(--accent);
+            text-align: center;
+            font-weight: 800;
+            text-shadow: 0 0 20px rgba(0, 255, 0, 0.3);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: var(--text-muted-2);
+            margin-bottom: 4rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .services-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .service-card {
+            background: var(--surface);
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            transition: all 0.4s ease;
+            border: 1px solid rgba(0, 255, 0, 0.1);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0, 255, 0, 0.3);
+            border-color: var(--accent);
+            background: var(--surface-hover);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 1.2rem;
+            display: block;
+        }
+
+        .service-title {
+            font-size: 1.5rem;
+            margin-bottom: 0.85rem;
+            color: var(--accent);
+            font-weight: 700;
+        }
+
+        .service-description {
+            line-height: 1.6;
+            color: var(--text-muted);
+            font-size: 0.98rem;
+        }
+
+        .fuel-types {
+            padding: 6rem 2rem;
+            background: var(--bg) url('Gasoline_Page_BG.png') center center / cover no-repeat;
+            color: var(--text);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .fuel-types::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background:
+                linear-gradient(180deg, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0.35) 45%, rgba(0,0,0,0.55) 100%),
+                radial-gradient(circle at 50% 50%, rgba(0, 255, 0, 0.08) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .fuel-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .fuel-card {
+            background: rgba(42, 42, 42, 0.68);
+            padding: 2rem;
+            border-radius: 18px;
+            border: 1px solid rgba(0, 255, 0, 0.32);
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+            backdrop-filter: blur(3px);
+        }
+
+        .fuel-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            border-color: var(--accent);
+            box-shadow: 0 18px 45px var(--accent-shadow);
+            background: rgba(47, 47, 47, 0.82);
+        }
+
+        [data-theme="light"] .fuel-card {
+            background: rgba(255, 255, 255, 0.84);
+        }
+
+        [data-theme="light"] .fuel-card:hover {
+            background: rgba(255, 255, 255, 0.96);
+        }
+
+        .fuel-name {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--accent);
+            text-shadow:
+                0 0 12px var(--accent-shadow),
+                0 0 30px rgba(0, 255, 0, 0.25);
+        }
+
+        .fuel-grade {
+            font-size: 1.1rem;
+            color: var(--text-strong);
+        }
+
+        .fuel-heading-chip {
+            width: fit-content;
+            margin-left: auto;
+            margin-right: auto;
+            padding: 0.5rem 1rem;
+            border-radius: 12px;
+            background: rgba(10, 14, 10, 0.44);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            backdrop-filter: blur(4px);
+            -webkit-backdrop-filter: blur(4px);
+            box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+        }
+
+        [data-theme="light"] .fuel-heading-chip {
+            background: rgba(14, 22, 16, 0.46);
+            border-color: rgba(255, 255, 255, 0.24);
+        }
+
+        /* Keep fuel heading/subtitle consistent with site-wide typography */
+        #fuel .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 0.75rem;
+            color: var(--accent);
+            text-shadow:
+                0 0 14px var(--accent-shadow),
+                0 2px 10px rgba(0, 0, 0, 0.72);
+        }
+
+        #fuel .section-subtitle {
+            font-size: 1.05rem;
+            color: var(--text-muted-2);
+            text-shadow:
+                0 1px 9px rgba(0, 0, 0, 0.7);
+            margin-bottom: 3rem;
+            max-width: 620px;
+        }
+
+        [data-theme="light"] #fuel .section-title,
+        [data-theme="light"] #fuel .section-subtitle {
+            color: var(--accent);
+        }
+
+        [data-theme="light"] #fuel .section-subtitle {
+            color: #FFFFFF;
+        }
+
+        .rewards {
+            padding: 4.75rem clamp(1rem, 3vw, 2rem);
+            background: var(--section-bg);
+            color: var(--text);
+            position: relative;
+            overflow-x: hidden;
+            isolation: isolate;
+            /* Half-width of centered 900px column (distance from viewport center to its edge) */
+            --rewards-content-half: min(450px, calc(50vw - 1rem));
+            --rewards-img-gap: 0.25rem;
+            /* Keep decorative art vertically fixed for stable layout */
+            --rewards-img-shift-y: 2.5rem;
+        }
+
+        .rewards-bg {
+            position: absolute;
+            top: calc(50% + var(--rewards-img-shift-y));
+            left: 50%;
+            /* Fit in side margins next to the centered 900px card (no overlap) */
+            width: min(430px, max(0px, calc((100vw - 920px) / 2)));
+            height: clamp(300px, 34vw, 560px);
+            max-height: min(92%, 600px);
+            min-width: 0;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: contain;
+            opacity: 0.9;
+            pointer-events: none;
+            z-index: 0;
+            filter: saturate(1.05);
+        }
+
+        /* Hug the rewards column: as close as possible without covering it */
+        .rewards-bg--1 {
+            transform: translate(
+                calc(-100% - var(--rewards-content-half) - var(--rewards-img-gap)),
+                -50%
+            );
+            background-image: url('Reward_Image_1.png');
+        }
+
+        .rewards-bg--2 {
+            transform: translate(
+                calc(var(--rewards-content-half) + var(--rewards-img-gap)),
+                -50%
+            );
+            background-image: url('Reward_Image_2.png');
+        }
+
+        .rewards-container {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .rewards-main {
+            width: 100%;
+            position: relative;
+            z-index: 1;
+            padding: 0;
+        }
+
+        .rewards-title {
+            font-size: 2.45rem;
+            font-weight: 900;
+            margin-bottom: 0.9rem;
+            color: var(--accent);
+            text-shadow:
+                0 0 28px rgba(0, 255, 0, 0.55),
+                0 0 52px rgba(0, 255, 0, 0.24);
+        }
+
+        .rewards-benefits {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1rem;
+            margin-top: 1.25rem;
+        }
+
+        .reward-item {
+            background: var(--surface);
+            padding: 1rem;
+            border-radius: 16px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+            border: 1px solid rgba(0, 255, 0, 0.32);
+            transition: all 0.3s ease;
+            backdrop-filter: blur(3px);
+        }
+        
+        .reward-item:hover {
+            transform: none;
+            border-color: var(--accent);
+            box-shadow: 0 18px 45px var(--accent-shadow);
+            background: var(--surface-hover);
+        }
+
+        .reward-icon {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .reward-text {
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: var(--text);
+            line-height: 1.3;
+        }
+
+        .reward-label {
+            display: block;
+            color: var(--text-strong);
+            font-weight: 800;
+            margin-bottom: 0;
+        }
+
+        [data-theme="light"] .rewards-bg {
+            opacity: 0.9;
+        }
+
+        .rewards .rewards-cta {
+            margin-top: 1.75rem;
+        }
+
+        [data-theme="light"] .reward-item {
+            background: rgba(255, 255, 255, 0.84);
+        }
+
+        [data-theme="light"] .reward-item:hover {
+            background: rgba(255, 255, 255, 0.96);
+        }
+
+        .locations {
+            padding: 6rem 2rem;
+            background: #0F0F0F;
+            position: relative;
+        }
+
+        .locations-content {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        #locations .section-subtitle {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        [data-theme="light"] #locations .section-subtitle {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .map-placeholder {
+            width: 100%;
+            height: 400px;
+            background: #1E1E1E;
+            border-radius: 20px;
+            margin: 3rem 0;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(0, 255, 0, 0.2);
+            overflow: hidden;
+        }
+
+        .map-embed {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .section-reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.75s ease, transform 0.75s ease;
+            will-change: opacity, transform;
+        }
+
+        .section-reveal.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .section-reveal,
+            .section-reveal.is-visible {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+        }
+
+        .footer {
+            padding: 4rem 2rem;
+            background: var(--bg);
+            color: var(--text);
+            text-align: left;
+            border-top: 1px solid rgba(0, 255, 0, 0.2);
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 2rem;
+        }
+
+        .footer-left {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .footer-team-image {
+            width: min(580px, 52vw);
+            max-width: 100%;
+            height: auto;
+            opacity: 0.9;
+            object-fit: contain;
+        }
+
+        .footer-links {
+            display: grid;
+            grid-template-columns: repeat(3, max-content);
+            grid-template-rows: repeat(2, auto);
+            column-gap: 4.25rem;
+            row-gap: 1.6rem;
+            margin-bottom: 2rem;
+            justify-content: flex-start;
+        }
+
+        .footer-link {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+        }
+
+        .footer-link:hover {
+            color: #00FF00;
+            text-shadow: 0 0 10px rgba(0, 255, 0, 0.8);
+        }
+
+        @media (max-width: 768px) {
+            .tagline { font-size: 1.5rem; }
+            .section-title { font-size: 2.2rem; }
+            .rewards-title { font-size: 2.5rem; }
+
+            .footer-content {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .footer-team-image {
+                width: min(380px, 92vw);
+            }
+
+            .rewards-main {
+                padding: 1.15rem;
+                border-radius: 18px;
+            }
+
+            .rewards-benefits {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .navbar {
+                padding: 0.25rem 1.25rem;
+            }
+
+            .navbar-content {
+                justify-content: space-between;
+            }
+
+            .navbar-logo img {
+                height: 76px;
+            }
+
+            .navbar-links {
+                position: fixed;
+                top: 56px;
+                left: 0;
+                right: 0;
+                background: rgba(30, 30, 30, 0.98);
+                backdrop-filter: blur(20px);
+                flex-direction: column;
+                padding: 1.25rem;
+                gap: 1rem;
+                transform: translateY(-100%);
+                opacity: 0;
+                transition: all 0.4s ease;
+                border-bottom: 2px solid rgba(0, 255, 0, 0.2);
+            }
+
+            .navbar-links.active {
+                transform: translateY(0);
+                opacity: 1;
+            }
+
+            .navbar-links.active .nav-link,
+            .navbar-links.active .nav-cta,
+            .navbar-links.active .theme-toggle {
+                animation: none;
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+            .mobile-menu-toggle {
+                display: block;
+            }
+        }
+
+        @media (max-width: 520px) {
+            .rewards-benefits {
+                grid-template-columns: 1fr;
+            }
+        }
+</style>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<div class="navbar" id="navbar">
+<div class="navbar-content"><a class="navbar-logo" href="#main-content">
+<img class="navbar-logo__dark" src="G-LOGO B Trans-2.png" alt="GOCO Fuel home">
+<img class="navbar-logo__light" src="G-LOGO W Trans-2.png" alt="GOCO Fuel home">
+</a> <button type="button" class=
+"mobile-menu-toggle" onclick="toggleMenu()">☰</button>
+<div class="navbar-links" id="navbarLinks"><a href="#services"
+class="nav-link">Services</a> <a href="#fuel" class="nav-link">Fuel
+Options</a> <a href="#rewards" class="nav-link">Rewards</a>
+<a href="#locations" class="nav-link">Locations</a> <a href="#"
+class="nav-link">Sign In</a> <a href="#rewards" class=
+"nav-cta">Join Rewards</a> <button type="button" class=
+"theme-toggle" id="themeToggle"> <span class="theme-toggle__label">Light
+Mode</span></button></div>
+</div>
+</div>
+<div id="main-content">
+<div class="hero">
+<div class="hero-bg-overlay"></div>
+<div class="hero-content">
+<h1 class="tagline" id="hero-heading">Fueling Communities Coast to
+Coast</h1>
+<p class="subtitle">Your trusted neighborhood stop for quality
+fuel, fresh food, and everyday essentials at hundreds of locations
+nationwide.</p>
+<div><a href="#locations" class="cta-button">Find a Location</a>
+<a href="#rewards" class="cta-button secondary">Join
+Rewards</a></div>
+</div>
+</div>
+<div id="services" class="services">
+<h2 id="services-heading" class="section-title">Everything You
+Need, One Convenient Stop</h2>
+<p class="section-subtitle">More than just fuel – we're your
+complete convenience destination</p>
+<div class="services-grid">
+<div class="service-card"><span class="service-icon">📱</span>
+<h3 class="service-title">Mobile Order &amp; Pickup</h3>
+<p class="service-description">Skip the line-order food, drinks, or
+essentials ahead of time and have everything ready when you arrive.</p>
+</div>
+<div class="service-card"><span class="service-icon">⚡</span>
+<h3 class="service-title">Express Checkout</h3>
+<p class="service-description">Fast, contactless payment options for a
+quick and seamless experience-get in and out in minutes.</p>
+</div>
+<div class="service-card"><span class="service-icon">🚚</span>
+<h3 class="service-title">Truck &amp; RV Friendly</h3>
+<p class="service-description">Spacious parking and easy-access pumps
+designed for trucks, RVs, and larger vehicles, making every stop smooth
+and stress-free.</p>
+</div>
+<div class="service-card"><span class="service-icon">🛒</span>
+<h3 class="service-title">Convenience Store</h3>
+<p class="service-description">Fully stocked with snacks, drinks,
+automotive supplies, and everyday essentials you need on the
+go.</p>
+</div>
+<div class="service-card"><span class="service-icon">🍕</span>
+<h3 class="service-title">Hot Food</h3>
+<p class="service-description">Fresh, hot food made daily including
+pizza, breakfast sandwiches, fried chicken, and rotating daily
+specials.</p>
+</div>
+<div class="service-card"><span class="service-icon">🥤</span>
+<h3 class="service-title">Beverages</h3>
+<p class="service-description">Premium coffee, fountain drinks,
+energy drinks, smoothies, and a wide selection of cold
+beverages.</p>
+</div>
+<div class="service-card"><span class="service-icon">🥖</span>
+<h3 class="service-title">Grocery Items</h3>
+<p class="service-description">Essential groceries including bread,
+milk, eggs, and fresh produce for those quick shopping needs.</p>
+</div>
+<div class="service-card"><span class="service-icon">🚻</span>
+<h3 class="service-title">Clean Restrooms</h3>
+<p class="service-description">Spotlessly maintained, spacious
+restrooms that are regularly cleaned and fully stocked for your
+comfort.</p>
+</div>
+</div>
+</div>
+<div id="fuel" class="fuel-types">
+<h2 id="fuel-heading" class="section-title fuel-heading-chip">Fuel Options for Every
+Vehicle</h2>
+<p class="section-subtitle fuel-heading-chip">Top-quality fuel at competitive
+prices</p>
+<div class="fuel-grid">
+<div class="fuel-card">
+<div class="fuel-name">Regular</div>
+<div class="fuel-grade">87 Octane</div>
+</div>
+<div class="fuel-card">
+<div class="fuel-name">Plus</div>
+<div class="fuel-grade">89 Octane</div>
+</div>
+<div class="fuel-card">
+<div class="fuel-name">Premium</div>
+<div class="fuel-grade">93 Octane</div>
+</div>
+<div class="fuel-card">
+<div class="fuel-name">Diesel</div>
+<div class="fuel-grade">Ultra Low Sulfur</div>
+</div>
+</div>
+</div>
+<div id="rewards" class="rewards">
+<div class="rewards-bg rewards-bg--1" aria-hidden="true"></div>
+<div class="rewards-bg rewards-bg--2" aria-hidden="true"></div>
+<div class="rewards-container">
+<div class="rewards-main">
+<h2 id="rewards-heading" class="rewards-title">GOCO Rewards
+Program</h2>
+<div class="rewards-benefits">
+<div class="reward-item">
+<div class="reward-icon">💰</div>
+<div class="reward-text">Earn 5¢ per gallon on every fuel
+purchase</div>
+</div>
+<div class="reward-item">
+<div class="reward-icon">🎁</div>
+<div class="reward-text">Get points on all in-store purchases</div>
+</div>
+<div class="reward-item">
+<div class="reward-icon">🎂</div>
+<div class="reward-text">Birthday rewards and exclusive member
+deals</div>
+</div>
+<div class="reward-item">
+<div class="reward-icon">📱</div>
+<div class="reward-text">Easy mobile app to track and redeem
+rewards</div>
+</div>
+<div class="reward-item">
+<div class="reward-icon">⏱️</div>
+<div class="reward-text"><span class="reward-label">Happy Hour Fuel
+Discounts</span></div>
+</div>
+<div class="reward-item">
+<div class="reward-icon">👥</div>
+<div class="reward-text"><span class="reward-label">Refer-a-Friend
+Bonus</span></div>
+</div>
+</div>
+<a href="#" class="cta-button rewards-cta">Sign Up Free
+Today</a></div></div>
+</div>
+<div id="locations" class="locations">
+<div class="locations-content">
+<h2 id="locations-heading" class="section-title">Find Your Nearest
+GOCO Fuel</h2>
+<p class="section-subtitle">Hundreds of locations nationwide
+serving local communities</p>
+<div class="map-placeholder"><div id="gocoMap" class="map-embed" aria-label=
+"Map showing GOCO fuel locations"></div></div>
+<p style=
+"font-size: 1.2rem; color: rgba(255, 255, 255, 0.7); margin-bottom: 2rem;">
+From coast to coast, GOCO Fuel is committed to serving your
+community with quality fuel, fresh food, and friendly service.</p>
+<a href="#" id="findStationBtn" class="cta-button">Find a Station Near You</a></div>
+</div>
+</div>
+<div class="footer">
+<div class="footer-content">
+<div class="footer-left">
+<h3 style=
+"margin-bottom: 2rem;">
+<img src="G-LOGO W Trans-2.png" alt="GOCO Fuel" style="height: 150px; width: auto;">
+</h3>
+<div class="footer-links"><a href="#" class=
+"footer-link">Locations</a> <a href="#" class="footer-link">Rewards
+Program</a> <a href="#" class="footer-link">Careers</a> <a href="#"
+class="footer-link">About Us</a> <a href="#" class=
+"footer-link">Contact</a> <a href="#" class="footer-link">Fuel
+Quality</a></div>
+<p style="margin-top: 2rem; opacity: 0.7;">© 2026 GOCO Fuel. All
+rights reserved. | Serving communities nationwide.</p>
+</div>
+<img src="Footer_Team_Members.png" alt="GOCO team member" class="footer-team-image">
+</div>
+<link rel="stylesheet" href=
+"https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity=
+"sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity=
+"sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script type="text/javascript">
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        function toggleMenu() {
+            const navbarLinks = document.getElementById('navbarLinks');
+            navbarLinks.classList.toggle('active');
+        }
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-link, .nav-cta').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('navbarLinks').classList.remove('active');
+            });
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href === '#') return;
+                e.preventDefault();
+                const target = document.querySelector(href);
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Smooth reveal transitions for each main section
+        (function initSectionTransitions() {
+            const sectionSelectors = ['.hero', '#services', '#fuel', '#locations', '.footer'];
+            const sections = sectionSelectors
+                .map((selector) => document.querySelector(selector))
+                .filter(Boolean);
+            if (!sections.length) return;
+
+            sections.forEach((section) => section.classList.add('section-reveal'));
+
+            const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (reduceMotion || !('IntersectionObserver' in window)) {
+                sections.forEach((section) => section.classList.add('is-visible'));
+                return;
+            }
+
+            const observer = new IntersectionObserver((entries, obs) => {
+                entries.forEach((entry) => {
+                    if (!entry.isIntersecting) return;
+                    entry.target.classList.add('is-visible');
+                    obs.unobserve(entry.target);
+                });
+            }, { threshold: 0.16, rootMargin: '0px 0px -8% 0px' });
+
+            sections.forEach((section) => observer.observe(section));
+        })();
+
+        // GOCO locations map with pins for provided sites
+        (function initLocationsMap() {
+            const mapEl = document.getElementById('gocoMap');
+            if (!mapEl || !window.L) return;
+
+            const gocoLocations = [
+                { name: 'GOCO Site 01', address: '5249 N Blue Angel Pkwy, Pensacola, FL 32526', lat: 30.451457, lon: -87.327075 },
+                { name: 'GOCO Site 02', address: '7111 W Fairfield Dr, Pensacola, FL 32506', lat: 30.430471, lon: -87.308025 },
+                { name: 'GOCO Site 03', address: '5703 W Jackson St, Pensacola, FL 32506', lat: 30.416593, lon: -87.292236 },
+                { name: 'GOCO Site 04', address: '5300 W Jackson St, Pensacola, FL 32506', lat: 30.417118, lon: -87.287570 },
+                { name: 'GOCO Site 05', address: '3900 N Davis Hwy, Pensacola, FL 32503', lat: 30.453182, lon: -87.220505 }
+            ];
+
+            const findStationBtn = document.getElementById('findStationBtn');
+            const map = L.map('gocoMap', { scrollWheelZoom: false }).setView([30.4213, -87.2169], 11);
+            L.tileLayer(
+                'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+                { attribution: '&copy; Esri' }
+            ).addTo(map);
+
+            const bounds = L.latLngBounds([]);
+            let mapUnlocked = false;
+
+            function setMapInteractionState(enabled) {
+                if (enabled) {
+                    map.scrollWheelZoom.enable();
+                    map.dragging.enable();
+                    map.doubleClickZoom.enable();
+                    map.boxZoom.enable();
+                    map.keyboard.enable();
+                    map.touchZoom.enable();
+                } else {
+                    map.scrollWheelZoom.disable();
+                    map.dragging.disable();
+                    map.doubleClickZoom.disable();
+                    map.boxZoom.disable();
+                    map.keyboard.disable();
+                    map.touchZoom.disable();
+                }
+            }
+
+            function unlockMapInteractions() {
+                if (mapUnlocked) return;
+                mapUnlocked = true;
+                setMapInteractionState(true);
+            }
+
+            // Keep map locked during page scroll until user intentionally interacts.
+            setMapInteractionState(false);
+            map.once('click', unlockMapInteractions);
+            if (findStationBtn) {
+                findStationBtn.addEventListener('click', unlockMapInteractions);
+            }
+
+            function pinLocations() {
+                for (const site of gocoLocations) {
+                    L.marker([site.lat, site.lon]).addTo(map).bindPopup(`<strong>${site.name}</strong><br>${site.address}`);
+                    bounds.extend([site.lat, site.lon]);
+                }
+                if (bounds.isValid()) map.fitBounds(bounds.pad(0.2));
+            }
+
+            pinLocations();
+        })();
+
+        // Theme toggle (dark/light)
+        (function initThemeToggle() {
+            const THEME_KEY = 'goco-theme';
+            const root = document.documentElement;
+            const btn = document.getElementById('themeToggle');
+
+            function applyTheme(theme) {
+                const next = theme === 'light' ? 'light' : 'dark';
+                root.dataset.theme = next;
+                try { localStorage.setItem(THEME_KEY, next); } catch (_) {}
+
+                if (!btn) return;
+                const isDark = next === 'dark';
+                btn.setAttribute('aria-pressed', String(isDark));
+                btn.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
+                const label = btn.querySelector('.theme-toggle__label');
+                if (label) label.textContent = isDark ? 'Light Mode' : 'Dark Mode';
+            }
+
+            function getInitialTheme() {
+                try {
+                    const saved = localStorage.getItem(THEME_KEY);
+                    if (saved === 'light' || saved === 'dark') return saved;
+                } catch (_) {}
+                const prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+                return prefersLight ? 'light' : 'dark';
+            }
+
+            applyTheme(getInitialTheme());
+
+            if (btn) {
+                btn.addEventListener('click', () => {
+                    const current = root.dataset.theme === 'light' ? 'light' : 'dark';
+                    applyTheme(current === 'dark' ? 'light' : 'dark');
+                });
+            }
+        })();
+</script>
+</body>
+</html>
